@@ -1,6 +1,6 @@
 # MADGAMES Android
 
-Android app for https://www.madgames.fun/. It opens MADGAMES in a WebView, adds native back, home and reload controls, supports fullscreen games, and opens external links in the user's browser or the appropriate app. A network connection is required.
+Android app for https://www.madgames.fun/. It opens MADGAMES in a WebView with a bottom navigation bar for Back, Home, Games, Search and Reload. The native colors match the website; fullscreen games hide the app controls. External links open in the user's browser or the appropriate app. A network connection is required.
 
 ## Build
 
