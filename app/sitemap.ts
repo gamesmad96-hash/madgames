@@ -2,7 +2,7 @@ import type {MetadataRoute} from 'next';
 import {getGames,getCategories} from '@/lib/catalog';
 import {guides} from '@/lib/guides';
 import {robloxTrafficGuides} from '@/lib/roblox-guides';
-import {MIN_INDEXABLE_CATEGORY_GAMES} from '@/lib/index-policy';
+import {MIN_INDEXABLE_CATEGORY_GAMES,isIndexableGame} from '@/lib/index-policy';
 
 function cleanBase(value:string){return value.replace(/\/$/,'')}
 function categorySlug(value:string){return value.toLowerCase().trim().replaceAll(' ','-')}
@@ -62,7 +62,7 @@ export default async function sitemap():Promise<MetadataRoute.Sitemap>{
     return [{url:`${base}/category/${c.slug}`,lastModified,changeFrequency:'daily' as const,priority:.75}];
   });
 
-  const gameUrls:MetadataRoute.Sitemap=games.map(g=>({
+  const gameUrls:MetadataRoute.Sitemap=games.filter(isIndexableGame).map(g=>({
     url:`${base}/game/${g.slug}`,
     lastModified:validDate(g.updatedAt)||validDate(g.publishedAt),
     changeFrequency:'weekly',

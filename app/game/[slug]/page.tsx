@@ -7,6 +7,7 @@ import {getTopicsForCategory} from '@/lib/seo-topics';
 import {PlayerShell} from '@/components/PlayerShell';
 import {ClientGameActions} from '@/components/ClientGameActions';
 import {GameSection} from '@/components/GameSection';
+import {isIndexableGame} from '@/lib/index-policy';
 
 const siteUrl=(process.env.NEXT_PUBLIC_SITE_URL||'https://www.madgames.fun').replace(/\/$/,'');
 
@@ -26,6 +27,7 @@ export async function generateMetadata({params}:{params:Promise<{slug:string}>})
   return{
     title:seoTitle,
     description,
+    robots:isIndexableGame(g)?undefined:{index:false,follow:true},
     keywords:[g.title,`free ${g.category.toLowerCase()} game`,`${g.category.toLowerCase()} games online`,'browser game','free online games'],
     alternates:{canonical:`/game/${g.slug}`},
     openGraph:{title:`${seoTitle} | MADGAMES.FUN`,description,url:`/game/${g.slug}`,images:g.thumbnailUrl?[{url:g.thumbnailUrl,alt:`${g.title} ${g.category} game thumbnail`}]:undefined},
@@ -75,7 +77,7 @@ export default async function GamePage({params}:{params:Promise<{slug:string}>})
     <nav className="breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><span>›</span><Link href={`/category/${categorySlug}`}>{game.category}</Link><span>›</span><span>{game.title}</span></nav>
     <div className="gameTopbar"><div><p className="tinyLabel">FREE ONLINE {game.category.toUpperCase()} GAME</p><h1>{game.title}</h1><p>{game.category} • {game.provider==='demo'?'Demo catalog':game.provider}</p></div><ClientGameActions slug={game.slug}/></div>
     <PlayerShell game={game}/>
-    <section className="contentCard"><h2>About {game.title}</h2><p>{game.description}</p><h3>How to play {game.title}</h3><p>{game.instructions||'Press Play and follow the instructions shown inside the game.'}</p>{game.controls?<><h3>{game.title} controls</h3><div className="controlChips"><span>{game.controls}</span></div></>:null}<div className="gameDetails"><span>Category <b><Link href={`/category/${categorySlug}`}>{game.category}</Link></b></span><span>Provider <b>{game.provider}</b></span><span>Mobile <b>{game.mobileSupported?'Yes':'No'}</b></span><span>Desktop <b>{game.desktopSupported?'Yes':'No'}</b></span></div><p>Browse more <Link href={`/category/${categorySlug}`}>{game.category.toLowerCase()} games</Link> or use <Link href="/search">Search</Link> to find another title.</p><Link className="reportLink" href={`/report-game?game=${encodeURIComponent(game.slug)}`}>Report a problem with this game</Link></section>
+    <section className="contentCard"><h2>About {game.title}</h2><p>{game.description}</p>{game.instructions?<><h3>How to play {game.title}</h3><p>{game.instructions}</p></>:null}{game.controls?<><h3>{game.title} controls</h3><div className="controlChips"><span>{game.controls}</span></div></>:null}<div className="gameDetails"><span>Category <b><Link href={`/category/${categorySlug}`}>{game.category}</Link></b></span><span>Provider <b>{game.provider}</b></span><span>Mobile <b>{game.mobileSupported?'Yes':'No'}</b></span><span>Desktop <b>{game.desktopSupported?'Yes':'No'}</b></span></div><p>Browse more <Link href={`/category/${categorySlug}`}>{game.category.toLowerCase()} games</Link> or use <Link href="/search">Search</Link> to find another title.</p><Link className="reportLink" href={`/report-game?game=${encodeURIComponent(game.slug)}`}>Report a problem with this game</Link></section>
     {relatedTopics.length?<section className="gameSection" aria-labelledby={`${game.slug}-collections`}><div className="sectionHead"><h2 id={`${game.slug}-collections`}>Find more games like {game.title}</h2></div><nav className="adminNav" aria-label={`Game collections related to ${game.title}`}>{relatedTopics.map(topic=><Link key={topic.slug} href={`/play/${topic.slug}`}>{topic.h1}</Link>)}</nav></section>:null}
     {relatedGuides.length?<section className="contentCard" aria-labelledby={`${game.slug}-guides`}><h2 id={`${game.slug}-guides`}>Helpful browser gaming guides</h2><p>These guides explain the broader play style, device or browser-game format connected to this category.</p>{relatedGuides.map(guide=><p key={guide.slug}><Link href={`/guides/${guide.slug}`}>{guide.title}</Link> — {guide.summary}</p>)}<p><Link href="/guides">Browse all gaming guides →</Link></p></section>:null}
     <GameSection title={`More ${game.category} games like ${game.title}`} items={related}/>

@@ -1,4 +1,16 @@
-// Pages that Google should index. AdSense rejected the site for "low value content",
-// so auto-generated, templated or near-empty pages are kept out of the index and sitemap.
-// Category pages with fewer games than this are noindexed until the catalog grows.
+import type {Game} from './types';
+
+// Keep short catalog entries out of search until they have useful, game-specific
+// editorial text. Provider imports do not include instructions by default.
 export const MIN_INDEXABLE_CATEGORY_GAMES=6;
+
+const GENERIC_INSTRUCTIONS=/^(?:press|click|tap) play\b|^start playing\b/i;
+
+export function isIndexableGame(game:Game):boolean{
+  const description=game.description.trim();
+  const instructions=game.instructions?.trim()||'';
+  return game.provider!=='demo'&&
+    description.length>=220&&
+    instructions.length>=80&&
+    !GENERIC_INSTRUCTIONS.test(instructions);
+}
