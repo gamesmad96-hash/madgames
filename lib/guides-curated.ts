@@ -4,6 +4,76 @@ import type {Guide} from './guides';
 // Each pick links to its game page; notes describe what the game actually asks of the player.
 export const curatedGuides:Guide[]=[
   {
+    slug:'platformer-and-obby-games-by-difficulty',
+    title:'Platformer and Obby Games by Difficulty: From First Jumps to Rage Rooms',
+    description:'Hand-picked platformers and obby obstacle courses on MADGAMES.FUN, sorted from beginner-friendly to genuinely hard, with practical tips for timing jumps and beating trap rooms.',
+    summary:'Platformers are all about jumping, but how hard they push you varies a lot. We sorted our picks into gentle starters, obby obstacle courses, puzzle platformers that make you think, and tough precision and troll platformers for players who want a real test.',
+    publishedAt:'2026-12-16',
+    updatedAt:'2026-12-16',
+    sections:[
+      {
+        heading:'How to get better at any platformer',
+        paragraphs:[
+          'Most failed jumps come from rushing, not from bad reflexes. When you enter a new room or stage, stop for a second and look at the whole screen: where the gaps are, which platforms move and where enemies patrol. Planning the route before you move makes the actual jumping much easier.',
+          'On a computer, keyboard controls are usually more precise than a mouse or touchpad, and on a phone it helps to rest your thumbs in place rather than lifting them between taps. If a section keeps beating you, break it into pieces: get through the first jump cleanly a few times, then focus on the next one. And when frustration builds, take a short break. Tired, tense play leads to more mistakes, and hard sections often feel easier after a pause.'
+        ]
+      },
+      {
+        heading:'Gentle starters: learn the basics without stress',
+        paragraphs:[
+          'These games teach running, jumping and timing at a comfortable pace, so they are a good place to start if you are new to platformers or want something relaxed.'
+        ],
+        picks:[
+          {slug:'sunny-spell',title:'Sunny Spell',note:'A little wizard jumps and drops between platforms to collect the ingredients each level needs. Some platforms are hard to reach, so you plan your route, but this version is a little easier than the original and friendly for new players.'},
+          {slug:'gorbo-the-orc-crown-quest',title:'Gorbo the Orc: Crown Quest',note:'A funny platform adventure where Gorbo battles monsters to win back his clan\'s golden crown. The opening stages teach you to run, jump and swing your cleaver at your own pace before later levels bring tougher enemies and trickier jumps.'},
+          {slug:'pixel-tower',title:'Pixel Tower',note:'A retro platformer about climbing a tower while collecting power-ups and coins and defeating enemies. Coins unlock characters with better skills, so each climb can go a little higher. It plays in landscape on mobile.'}
+        ]
+      },
+      {
+        heading:'Obby obstacle courses: timing, traps and checkpoints',
+        paragraphs:[
+          'Obby games are 3D obstacle courses built around jumping, sprinting and dodging. The key skill is judging distance in 3D: before a long jump, line your character up straight with the next platform, because a slight angle is the most common reason for falling short. Watch moving and disappearing platforms through one full cycle before you commit.'
+        ],
+        picks:[
+          {slug:'obby-traps-and-jumps',title:'Obby: Traps And Jumps',note:'20 levels split into three stages each, with disappearing platforms, moving traps and tricky gaps. Every stage has three stars to collect, and the difficulty rises steadily, so later levels become a real platforming test.'},
+          {slug:'obby-keyboard-escape',title:'Obby Keyboard Escape',note:'A 3D course where keyboard timing matters as you run, jump and dodge traps. The courses get harder as you progress, so practice pays off.'},
+          {slug:'obby-spider-swing',title:'Obby: Spider Swing',note:'20 parkour levels where you shoot webs to swing over gaps and around lasers. The swinging uses physics, so the skill is timing when to attach and when to let go. One mistake sends you back.'},
+          {slug:'obby-cart-rush',title:'Obby Cart Rush',note:'Ride a wooden minecart down roller-coaster tracks across five themed worlds. Hold to speed up, brake before sharp turns and jump gaps to stay on the rails, a mix of racing and obby.'},
+          {slug:'obby-rainbow-parkour-two-player',title:'Obby Rainbow Parkour Two Player',note:'Colourful rainbow obstacle courses you can play alone or with a friend on the same device, each player using their own keys. A good pick for learning obby jumps together.'}
+        ]
+      },
+      {
+        heading:'Puzzle platformers: think before you jump',
+        paragraphs:[
+          'In these games, good timing is not enough on its own. Each level has a trick to work out, so when you get stuck, stop jumping and look at what in the room is different or what an obstacle might be there to do.'
+        ],
+        picks:[
+          {slug:'level-once-again',title:'Level Once Again',note:'Guide Veer through 100 trapped rooms across 4 worlds to rescue Tara from the villain Kaal, with 7 bosses on the way. Rooms that look familiar often hide a new twist, so you have to watch closely before you jump.'},
+          {slug:'zappy',title:'Zappy',note:'A 2D puzzle adventure about a robot delivering a mysterious box past obstacles, traps and enemies. Each level needs a bit of thought as well as good timing.'}
+        ]
+      },
+      {
+        heading:'Hard mode: precision and troll platformers',
+        paragraphs:[
+          'These are for players who enjoy failing, learning and trying again. In trap-heavy games, treat every death as information: remember where the spike appeared or which floor vanished, and the next attempt gets further. Short rooms mean each mistake only costs a few seconds, so keep your attempts quick rather than overthinking.'
+        ],
+        picks:[
+          {slug:'ninja-platformer-rage',title:'Ninja Platformer Rage',note:'A tough precision platformer built from short, trap-filled rooms. Your ninja can run, climb walls, double-jump, and throw a shadow and teleport to it, and you will need every move to get past spikes and moving hazards. Clear rooms fast to chase better times.'},
+          {slug:'hazard-pay',title:'Hazard Pay',note:'A troll platformer in a factory where floors disappear, doors move away and spikes appear right where you planned to land. Pick a worker with their own ability, such as wall-jumping, and expect to fail often while you learn each room\'s tricks.'},
+          {slug:'blocky-adventures',title:'Blocky Adventures',note:'A fast platformer where every jump counts: 50 levels across five worlds, from icy caverns to blazing volcanoes, plus a secret mega-level to find.'},
+          {slug:'keyboard-escape-block-speed-1',title:'Keyboard Escape Block Speed +1',note:'A giant computer keyboard turned into an obstacle course where every key is a platform and your runner gets faster with each step. Early courses are gentle, but the speed bonus stacks up quickly into a real test of timing and focus.'},
+          {slug:'monster-bounce-game',title:'Monster Bounce Game',note:'Time each bounce to guide a monster through obstacles and tricky platforms. Levels get faster and more complex as you go, so quick reflexes matter.'}
+        ]
+      }
+    ],
+    faqs:[
+      {question:'Which platformer is best for a complete beginner?',answer:'Sunny Spell is a little easier than the original version and made friendly for new players, and Gorbo the Orc: Crown Quest teaches its moves in the opening stages so you can learn at your own pace.'},
+      {question:'What is the hardest platformer on this list?',answer:'Ninja Platformer Rage and Hazard Pay are the toughest. Ninja Platformer Rage asks you to combine wall climbs, double jumps and shadow teleports in trap-filled rooms, while Hazard Pay hides traps that you only learn by failing.'},
+      {question:'Can I play an obby game with a friend on one device?',answer:'Yes. Obby Rainbow Parkour Two Player lets two players share the same device, each using their own keys to run and jump.'}
+    ],
+    relatedCategories:[{name:'Adventure',slug:'adventure'},{name:'Arcade',slug:'arcade'},{name:'Action',slug:'action'},{name:'Puzzle',slug:'puzzle'},{name:'Casual',slug:'casual'}]
+  },
+  {
     slug:'cooking-shop-and-tycoon-management-games',
     title:'Cooking, Shop and Tycoon Games: Serve Customers and Grow a Business',
     description:'Hand-picked cooking, restaurant, supermarket and tycoon games on MADGAMES.FUN, grouped by pace: fast order-serving games, shops you build up, idle tycoons and calm no-rush games.',
