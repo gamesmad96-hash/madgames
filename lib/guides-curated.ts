@@ -4,6 +4,68 @@ import type {Guide} from './guides';
 // Each pick links to its game page; notes describe what the game actually asks of the player.
 export const curatedGuides:Guide[]=[
   {
+    slug:'endless-runner-games-compared',
+    title:'Endless Runner Games Compared: Lane Runners, Crowd Rushes and Endless Drives',
+    description:'A hand-picked comparison of the endless runner and rush games on MADGAMES.FUN: classic lane runners, collect-and-grow rush games, and endless driving, snowboarding and flying games, with tips for scoring higher.',
+    summary:'"Runner" covers several quite different games. Some never end and only ask how far you can get, some are short tracks where what you collect decides the finish, and some swap running for a car, a snowboard or wings. We grouped our picks by type so you can find the kind of run you actually enjoy.',
+    publishedAt:'2026-12-23',
+    updatedAt:'2026-12-23',
+    sections:[
+      {
+        heading:'Three kinds of runner, and how to score higher in all of them',
+        paragraphs:[
+          'Endless runners move forward on their own, so your only job is steering: switch lanes, jump or dodge. The run ends at your first big mistake, and your score is mostly distance plus what you picked up. Rush games look similar but are built as short levels that end at a finish line, where the crowd, money or items you gathered on the way decide whether you win. Endless drives and flyers use the same idea with a vehicle or a flying character, which changes how the controls feel more than how the game works.',
+          'A few habits help in every one of them. Look further ahead than feels natural: by the time an obstacle is right in front of you it is usually too late to move cleanly. Stay in the middle lane when you can, because it leaves you two escape routes instead of one. Treat collectibles as a bonus, not a goal; swerving for one coin into a hard-to-escape position ends more runs than anything else. On a phone, short, deliberate swipes beat long ones, and on a computer the arrow keys usually give finer control. If your runs start ending early, take a short break, because runners get faster over time and tired reactions show quickly.'
+        ]
+      },
+      {
+        heading:'Classic lane runners: dodge, collect and keep going',
+        paragraphs:[
+          'These are the pure "how far can you get" runners. They are the best fit for quick sessions, since one run takes as long as you survive, and every one of them works with keyboard or touch.'
+        ],
+        picks:[
+          {slug:'forest-dash',title:'Forest Dash',note:'A colourful 3D endless runner on a sunny forest trail where you switch lanes to dodge rocks and logs. A bright, easy-to-read starting point if you are new to the genre.'},
+          {slug:'bus-and-amp-subway-rush',title:'Bus & Subway Rush',note:'An endless city runner that follows a bus and subway route through busy streets. Busier surroundings than a forest trail, so it rewards watching the road well ahead.'},
+          {slug:'baby-runner-game',title:'Baby Runner Game',note:'An endless runner with a cute baby character: run, dodge obstacles and collect rewards. A friendly look that suits younger players.'},
+          {slug:'run-witch-run',title:'Run Witch Run',note:'A fast runner set in a dark, cursed forest, where you guide a little witch along the path. Darker and moodier than most runners here.'},
+          {slug:'ninja-on-the-run',title:'Ninja on the Run',note:'An endless action runner where your ninja races along a path full of traps and enemies, not just static obstacles. The most action-heavy pick in this group.'}
+        ]
+      },
+      {
+        heading:'Collect-and-grow rush games: the finish line decides',
+        paragraphs:[
+          'In these games each level has an end, and what you gather on the way matters more than raw survival. The key skill is choosing your path: going through the right gates or pickups early sets you up for the finish, so it is worth watching what is coming instead of grabbing everything in front of you.'
+        ],
+        picks:[
+          {slug:'crowd-rush-game',title:'Crowd Rush Game',note:'Lead a growing crowd along the path, picking up new members as you go. A bigger crowd is your strength, so protecting it matters as much as growing it.'},
+          {slug:'money-rush-game',title:'Money Rush Game',note:'An arcade runner about collecting as much cash as you can along the path. Simple goal, but greedy routes can cost you.'},
+          {slug:'pastry-evolution-game',title:'Pastry Evolution Game',note:'A sweet runner where you collect and upgrade pastries by choosing the right path. Each choice changes what you carry to the end.'},
+          {slug:'weight-balance-journey',title:'Weight Balance Journey',note:'A runner with a twist: you change your character\'s weight to hit an exact target at the end, so collecting too much is as bad as too little. Good for players who like a bit of planning.'},
+          {slug:'ladder-rush-race',title:'Ladder Rush Race',note:'A running race against a rival where you collect pieces along the track and use them to build your way forward. Being head to head makes it feel more like a race than a score chase.'}
+        ]
+      },
+      {
+        heading:'Endless runs on wheels, boards and wings',
+        paragraphs:[
+          'If running on foot feels samey, these keep the endless format but change how you move. Driving games add traffic that moves on its own, the snowboard adds downhill speed, and flyers ask you to hold a line through gaps rather than jump.'
+        ],
+        picks:[
+          {slug:'traffic-run-game',title:'Traffic Run Game',note:'An endless traffic racer through busy city roads where the aim is to dodge cars and avoid crashes. Because the other cars move, reading their lanes is the main skill.'},
+          {slug:'endless-car-race-game',title:'Endless Car Race Game',note:'An endless driving game: take your car onto the road and avoid traffic and obstacles for as long as you can. A straightforward pick for players who prefer cars to characters.'},
+          {slug:'sila',title:'Sila',note:'An endless snowboarding game where you race down a snowy mountain, dodge obstacles and see how far you can go. A seasonal-feeling change from city roads.'},
+          {slug:'skybound-dash-crown-rush',title:'Skybound Dash: Crown Rush',note:'A quick arcade flyer in a neon sky where you fly through gaps between thorns. Short, sharp runs that test precise timing.'},
+          {slug:'the-greedy-crow',title:'The Greedy Crow',note:'An endless flying game about a very hungry crow who collects tasty vadas while flying through the sky. Lighter and more playful than Skybound Dash.'}
+        ]
+      }
+    ],
+    faqs:[
+      {question:'What is the difference between an endless runner and a rush game?',answer:'An endless runner keeps going until you make a mistake, and your score is mostly how far you got. A rush game, such as Crowd Rush Game or Weight Balance Journey, is a short level with a finish line, and what you collected on the way decides the result.'},
+      {question:'Which runner is best for a beginner?',answer:'Forest Dash is a good start: it is a bright 3D lane runner where you simply switch lanes to dodge rocks and logs. Baby Runner Game is another gentle, friendly-looking option.'},
+      {question:'Can I play these runners on a phone?',answer:'Yes. Every game in this guide lists touch controls as well as keyboard and is marked as playable on mobile. Short, deliberate swipes usually work better than long ones.'}
+    ],
+    relatedCategories:[{name:'Action',slug:'action'},{name:'Adventure',slug:'adventure'},{name:'Racing',slug:'racing'},{name:'Arcade',slug:'arcade'},{name:'Casual',slug:'casual'}]
+  },
+  {
     slug:'platformer-and-obby-games-by-difficulty',
     title:'Platformer and Obby Games by Difficulty: From First Jumps to Rage Rooms',
     description:'Hand-picked platformers and obby obstacle courses on MADGAMES.FUN, sorted from beginner-friendly to genuinely hard, with practical tips for timing jumps and beating trap rooms.',
