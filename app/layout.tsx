@@ -63,7 +63,6 @@ export default function RootLayout({children}:{children:React.ReactNode}){
     ]
   };
   return <html lang="en"><head>
-    <meta name="google-adsense-account" content={adsensePublisherId}/>
     <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsensePublisherId}`} crossOrigin="anonymous"/>
   </head><body>
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(identityLd)}}/>
